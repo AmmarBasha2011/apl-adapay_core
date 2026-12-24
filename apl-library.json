@@ -1,0 +1,20 @@
+{
+  "name": "adapay_core",
+  "package": "adapay-core",
+  "version": "1.0.0",
+  "title": "مكتبة adapay_core للغة APL",
+  "description": "مكتبة adapay_core للغة APL. كلمات عربية للغة APL تلف حزمة adapay_core.",
+  "entry": "adapay_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adapay-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adapay_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adapay_core"
+}
